@@ -10,6 +10,7 @@ Sou desenvolvedor web e termino **Ciência da Computação na UNIP** em dezembro
 ## Sites no ar
 - [henriqueejuliano.com.br](https://henriqueejuliano.com.br): site oficial da dupla Henrique & Juliano (WordPress + Elementor, pela agência Jooy)
 - [metacitroen.com.br](https://metacitroen.com.br) e [metapeugeot.com.br](https://metapeugeot.com.br): sites de concessionárias (WordPress + Elementor, pela Jooy)
+- [eogrelo.com.br](https://eogrelo.com.br), [guilhermeschmitt.com.br](https://guilhermeschmitt.com.br) e [dranicollicarneiro.com.br](https://dranicollicarneiro.com.br): mais sites feitos pela Jooy (WordPress + Elementor)
 - [chimelli.com.br](https://chimelli.com.br), [pneusfasttire.com.br](https://pneusfasttire.com.br) e [metricsmkt.com.br](https://metricsmkt.com.br): código próprio, repositórios abaixo
 
 ## Código
