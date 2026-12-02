@@ -7,7 +7,12 @@ Sou desenvolvedor web e termino **Ciência da Computação na UNIP** em dezembro
 - 🌐 Portfólio: [chimelli.com.br](https://chimelli.com.br)
 - 📫 [LinkedIn](https://www.linkedin.com/in/joaopaulochimelli) · joaopaulopossoni@hotmail.com
 
-## Projetos em destaque
+## Sites no ar
+- [henriqueejuliano.com.br](https://henriqueejuliano.com.br): site oficial da dupla Henrique & Juliano (WordPress + Elementor, pela agência Jooy)
+- [metacitroen.com.br](https://metacitroen.com.br) e [metapeugeot.com.br](https://metapeugeot.com.br): sites de concessionárias (WordPress + Elementor, pela Jooy)
+- [chimelli.com.br](https://chimelli.com.br), [pneusfasttire.com.br](https://pneusfasttire.com.br) e [metricsmkt.com.br](https://metricsmkt.com.br): código próprio, repositórios abaixo
+
+## Código
 | Projeto | O que mostra | Stack |
 |---|---|---|
 | [site-chimelli](https://github.com/JoaoChimelli/site-chimelli) | Site próprio migrado de WordPress para código puro, com medição de acessos sem cookies (PHP) | HTML · CSS · JS · PHP |
