@@ -16,6 +16,7 @@ Sou desenvolvedor web e termino **Ciência da Computação na UNIP** em dezembro
 ## Código
 | Projeto | O que mostra | Stack |
 |---|---|---|
+| [api-leads-node](https://github.com/JoaoChimelli/api-leads-node) | API REST de leads com webhook para formulários, filtros, paginação e 10 testes de integração | Node.js · Express · SQLite |
 | [site-chimelli](https://github.com/JoaoChimelli/site-chimelli) | Site próprio migrado de WordPress para código puro, com medição de acessos sem cookies (PHP) | HTML · CSS · JS · PHP |
 | [lp-fast-tire](https://github.com/JoaoChimelli/lp-fast-tire) | Busca de lojas por cidade e GTM server-side | HTML · CSS · JS · GTM |
 | [lp-metrics-marketing](https://github.com/JoaoChimelli/lp-metrics-marketing) | Vídeo de fundo, rolagem suave e animações | HTML · CSS · JS |
